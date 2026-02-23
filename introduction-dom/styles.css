@@ -1,0 +1,115 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  padding: 30px;
+  line-height: 1.6;
+}
+
+/* Main Title */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* Section Styling */
+h2 {
+  margin-top: 30px;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+hr {
+  margin: 25px 0;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+/* Buttons */
+button {
+  padding: 8px 14px;
+  border: none;
+  background-color: #2d89ef;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 5px;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #1b5fa7;
+}
+
+/* Box Common Style */
+#colorBox,
+#toggleBox,
+#rotateBox,
+#hoverBox {
+  margin-top: 10px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+/* Counter */
+#number {
+  margin: 10px 0;
+  font-size: 24px;
+  color: #333;
+}
+
+/* Input */
+input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-top: 5px;
+  width: 200px;
+}
+
+#showText {
+  margin-top: 8px;
+  font-weight: bold;
+  color: #444;
+}
+
+/* Traffic Light Layout */
+#redLight,
+#yellowLight,
+#greenLight {
+  margin: 5px 0;
+}
+
+/* Hover Effect */
+#hoverBox:hover {
+  background-color: #555;
+}
+
+/* Light / Dark Mode */
+.dark-mode {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode p,
+.dark-mode h3 {
+  color: #f0f0f0;
+}
+
+.dark-mode button {
+  background-color: #444;
+}
+
+.dark-mode button:hover {
+  background-color: #666;
+}
